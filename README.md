@@ -13,7 +13,7 @@ A Python application that processes Excel financial transaction data, detects an
 ## Installation
 
 ```bash
-pip install pandas openpyxl python-dateutil
+uv sync
 ```
 
 ## Quick Start
