@@ -134,7 +134,7 @@ The application handles:
 - Duplicate transaction IDs
 - File permission issues
 
-All errors are logged to `financial_processor.log`.
+All errors are logged to `log.log`.
 
 ## Testing
 
@@ -148,19 +148,6 @@ python main.py --file data/sample/financial_transactions.xlsx
 - Processes 100K transactions in ~10 seconds
 - Memory usage: ~50MB for 100K records
 - Supports files up to 1M transactions
-
-## Dependencies
-
-- `pandas>=1.3.0` - Data processing
-- `openpyxl>=3.0.0` - Excel file handling
-- `python-dateutil>=2.8.0` - Date parsing
-
-## Contributing
-
-1. Fork the repository
-2. Create feature branch
-3. Add tests for new functionality
-4. Submit pull request
 
 ## License
 
